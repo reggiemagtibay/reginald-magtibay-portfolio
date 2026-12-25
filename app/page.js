@@ -103,7 +103,7 @@ export default function Home(){return <main>
 <p className="mack-subtitle">Beyond the noise, outrage and assumptions of a divided internet</p>
 <p>When Macklemore was removed from Ed Sheeran’s U.S. tour following his onstage support for Palestine, the reaction online was immediate and divided. I wanted to understand what that reaction actually represented and whether the loudest voices reflected broader audience opinion.</p>
 <p>I collected and manually coded 1,020 comments from 42 source units across YouTube, Reddit, Facebook, Instagram and X, examining attitudes towards Macklemore, his advocacy for Palestine and his removal from the tour.</p>
-<p>The analysis found that online backlash was not the same as support for consequences: 73.6% of comments opposed his removal, while attitudes, arguments and emotional intensity varied substantially across platforms.</p>
+<p>The analysis found that online backlash was not the same as support for consequences: of the 261 comments that expressed a view on his removal, 73.6% opposed it, while attitudes, arguments and emotional intensity varied substantially across platforms.</p>
 <div className="tags"><span>SOCIAL LISTENING</span><span>CONTENT ANALYSIS</span><span>POWER BI</span><span>PREDICTIVE MODELLING</span></div>
 <a className="case-link" href="/work/macklemore-online-backlash">EXPLORE THE INVESTIGATION <b>↗</b></a>
 </div>
@@ -112,7 +112,7 @@ export default function Home(){return <main>
 <img src="https://www.edgeofsports.com/column/macklemore-is-a-seattle-sports-superfan-now-he-is-also-a-target/img/column/primary.jpg" alt="Macklemore performing onstage during a concert"/>
 <div className="mack-photo-wash"></div>
 <div className="mack-photo-label">MACKLEMORE / PALESTINE / ONLINE BACKLASH</div>
-<div className="mack-photo-stat"><strong>73.6%</strong><span>OPPOSED REMOVAL</span></div>
+<div className="mack-photo-stat"><strong>73.6%</strong><span>OF 261 STATED VIEWS OPPOSED REMOVAL</span></div>
 <div className="mack-photo-signals"><span><b>1,020</b> COMMENTS</span><span><b>42</b> SOURCES</span><span><b>5</b> PLATFORMS</span></div>
 <figcaption>EDITORIAL CONTEXT / MACKLEMORE</figcaption>
 </figure>
